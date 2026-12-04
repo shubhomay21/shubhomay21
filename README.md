@@ -1,5 +1,5 @@
 # 💫 About Me:
-🎓 CSE (Cyber Security) Student at MSIT'29<br>🔐 Passionate about Cybersecurity, Ethical Hacking & Technology.<br>🚀 Exploring, learning, and growing in the world of Cybersecurity.
+🎓 B.Tech CSE (Cyber Security) @ MSIT'29<br>🔐 Passionate about Cybersecurity, Ethical Hacking & Technology.<br>🚀 Exploring, learning, and growing in the world of Cybersecurity.
 
 
 ## 🌐 Socials:
