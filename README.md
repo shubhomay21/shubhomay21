@@ -1,5 +1,5 @@
 <!-- Profile Header -->
-# 💫 About Me:
+# 💫 About Me :
 
 🎓 B.Tech CSE (Cyber Security) @ MSIT'29<br>🔐 Passionate about Cybersecurity, Ethical Hacking & Technology.<br>🚀 Exploring, learning, and growing in the world of Cybersecurity.
 
@@ -43,8 +43,5 @@
 [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/shubhomay21) 
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shubhomays@gmail.com) 
 
----
-
-[![](https://komarev.com/ghpvc/?username=shubhomay21&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Footer -->
